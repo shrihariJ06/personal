@@ -2,7 +2,7 @@
   "name": "my-tracker",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://GITHUB_USERNAME.github.io/REPO_NAME",
+  "homepage": "https://shrihariJ06.github.io/personal",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
